@@ -310,8 +310,7 @@ This creates:
 
 ## 📄 License
 
-This project is licensed under the MIT License.
-
+This project is licensed.
 ## 🆘 Support
 
 For support and questions:
